@@ -10,7 +10,13 @@
                 <div class="flex items-center justify-between">
                     <div>
                         <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500">Overview</p>
-                        <h2 class="mt-2 text-2xl font-semibold text-slate-900">Welcome back, Alex</h2>
+                        <h2 class="mt-2 text-2xl font-semibold text-slate-900">Welcome back, 
+                            @if($role === 'Admin')
+                                Admin
+                            @else
+                                {{ $username }}
+                            @endif
+                        </h2>
                     </div>
                     <span class="rounded-full bg-emerald-100 px-3 py-1 text-sm font-medium text-emerald-700">Online</span>
                 </div>
@@ -46,5 +52,14 @@
                 <p class="mt-3 text-sm leading-7 text-slate-600">This is placeholder content to show how the right-hand area can hold supporting details and summaries.</p>
             </section>
         </aside>
+        
+    </div>
+    <div class="w-50 bg-red-500 h-[50px]">
+        <h1>All Users</h1>
+        <ul>
+            @foreach ($users as $user)
+                <li>{{ $user['name'] }} - {{ $user['email'] }}</li>
+            @endforeach
+        </ul>
     </div>
 @endsection

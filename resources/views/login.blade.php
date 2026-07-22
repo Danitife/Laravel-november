@@ -47,7 +47,7 @@
 
             <p class="mt-6 text-center text-sm text-slate-400">
                 Need an account?
-                <a href="/" class="font-medium text-sky-300 transition hover:text-sky-200">Go back home</a>
+                <a href="/register" class="font-medium text-sky-300 transition hover:text-sky-200">Go back home</a>
             </p>
         </div>
     </div>
